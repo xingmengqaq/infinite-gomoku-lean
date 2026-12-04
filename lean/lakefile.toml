@@ -1,0 +1,7 @@
+name = "gomoku"
+version = "0.1.0"
+defaultTargets = ["Gomoku"]
+
+[[lean_lib]]
+name = "Gomoku"
+precompileModules = true
